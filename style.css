@@ -1,0 +1,33 @@
+body {
+    background-color: blue;
+    background-image: linear-gradient(green,red,grey,yellow);
+    background-repeat: no-repeat;
+    background-position: top center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.yamate {
+    background-image: linear-gradient(red,green);
+    border-radius: 16px;
+    color: aliceblue;
+}
+.triplet {
+    background-color: antiquewhite;
+    border-radius: 12px;
+    color: honeydew
+}
+.tubg67 {
+    width: 60px;
+    height: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    animation: hipixel 3s infinite alternate;
+}
+@keyframes hipixel {
+    from {background-color: azure;}
+    to {background-color: silver;}
+}
+.flab {
+    text-align: center;
+    color: gold;
+    
+}
